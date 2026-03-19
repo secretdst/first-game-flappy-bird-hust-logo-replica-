@@ -31,8 +31,14 @@ start = False
 
 BIRD_X = 100
 bird_y = 250
-birdsizex = 60
-birdsizey = 50
+
+#setting for HUST logo
+birdsizex = 50
+birdsizey = 70
+
+# setting for bird/red rectangle
+#birdsizex = 60
+#birdsizey = 50
 
 hitable=True
 
@@ -180,11 +186,14 @@ while running :
 
 #object
 	bird_y+=velocity
-	#bird = screen.blit(logo, (BIRD_X, bird_y))
+	#logo hust
+	bird = screen.blit(logo, (BIRD_X, bird_y))
+	# red rectangle
 	#bird = pygame.draw.rect(screen,RED, (BIRD_X, bird_y, birdsize, birdsize))
-	if velocity>0 : bird = screen.blit(birdd_image,(BIRD_X, bird_y))
-	elif velocity<0 : bird = screen.blit(birdu_image,(BIRD_X, bird_y))
-	elif velocity==0 : bird = screen.blit(birds_image,(BIRD_X, bird_y))
+	# the bird
+	#if velocity>0 : bird = screen.blit(birdd_image,(BIRD_X, bird_y))
+	#elif velocity<0 : bird = screen.blit(birdu_image,(BIRD_X, bird_y))
+	#elif velocity==0 : bird = screen.blit(birds_image,(BIRD_X, bird_y))
 
 
 	basebarrier = screen.blit(base, (0,450))
